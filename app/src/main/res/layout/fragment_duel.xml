@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Duel"
+    tools:layout_editor_absoluteX="-60dp"
+    tools:layout_editor_absoluteY="-214dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:layout_editor_absoluteX="-60dp"
+        tools:layout_editor_absoluteY="-214dp">
+
+        <ImageButton
+            android:id="@+id/imageButton6"
+            android:layout_width="88dp"
+            android:layout_height="173dp"
+            android:background="@android:color/transparent"
+            android:scaleType="fitCenter"
+            android:src="@drawable/white"
+            tools:layout_editor_absoluteX="218dp"
+            tools:layout_editor_absoluteY="44dp" />
+
+        <ImageButton
+            android:id="@+id/imageButton7"
+            android:layout_width="100dp"
+            android:layout_height="131dp"
+            android:background="@android:color/transparent"
+            android:scaleType="fitCenter"
+            android:src="@drawable/white"
+            tools:layout_editor_absoluteX="294dp"
+            tools:layout_editor_absoluteY="68dp" />
+
+        <ImageButton
+            android:id="@+id/imageButton8"
+            android:layout_width="100dp"
+            android:layout_height="131dp"
+            android:background="@android:color/transparent"
+            android:scaleType="fitCenter"
+            android:src="@drawable/white"
+            tools:layout_editor_absoluteX="384dp"
+            tools:layout_editor_absoluteY="68dp" />
+
+        <ImageButton
+            android:id="@+id/imageButton9"
+            android:layout_width="100dp"
+            android:layout_height="131dp"
+            android:background="@android:color/transparent"
+            android:scaleType="fitCenter"
+            android:src="@drawable/white"
+            tools:layout_editor_absoluteX="118dp"
+            tools:layout_editor_absoluteY="68dp" />
+
+        <ImageButton
+            android:id="@+id/imageButton10"
+            android:layout_width="100dp"
+            android:layout_height="131dp"
+            android:background="@android:color/transparent"
+            android:scaleType="fitCenter"
+            android:src="@drawable/white"
+            tools:layout_editor_absoluteX="468dp"
+            tools:layout_editor_absoluteY="68dp" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:layout_width="726dp"
+            android:layout_height="138dp"
+            android:orientation="horizontal"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            tools:layout_editor_absoluteX="1dp"
+            tools:layout_editor_absoluteY="272dp" />
+
+        <Button
+            android:id="@+id/win"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="win"
+            tools:layout_editor_absoluteX="556dp"
+            tools:layout_editor_absoluteY="12dp" />
+
+        <Button
+            android:id="@+id/lose"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="lose"
+            tools:layout_editor_absoluteX="586dp"
+            tools:layout_editor_absoluteY="72dp" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>
